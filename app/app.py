@@ -47,6 +47,23 @@ st.markdown(
     .result-note {color: #637083; font-size: .9rem; margin-top: .4rem;}
     div[data-testid="stMetric"] {background: white; border: 1px solid #e1e8ef;
                                  padding: .8rem 1rem; border-radius: 14px;}
+    div[data-testid="stMetric"] [data-testid="stMetricLabel"],
+    div[data-testid="stMetric"] [data-testid="stMetricLabel"] p {
+        color: #5b677a !important;
+    }
+    div[data-testid="stMetric"] [data-testid="stMetricValue"],
+    div[data-testid="stMetric"] [data-testid="stMetricValue"] div {
+        color: #102a43 !important;
+    }
+    button[data-baseweb="tab"],
+    button[data-baseweb="tab"] p {
+        color: #526274 !important;
+        font-weight: 600 !important;
+    }
+    button[data-baseweb="tab"][aria-selected="true"],
+    button[data-baseweb="tab"][aria-selected="true"] p {
+        color: #d9363e !important;
+    }
     </style>
     <div class="hero">
       <h1>🚗 German Used-Car Price Estimator</h1>
