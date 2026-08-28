@@ -1,0 +1,68 @@
+{
+  "best_model": "XGBoost",
+  "snapshot_year": 2023,
+  "training_rows": 46100,
+  "test_rows": 11525,
+  "random_state": 42,
+  "features": [
+    "brand",
+    "model",
+    "fuel_type",
+    "transmission",
+    "horsepower",
+    "vehicle_age",
+    "mileage_km",
+    "km_per_year"
+  ],
+  "target": "price_eur",
+  "split_before_learned_preprocessing": true,
+  "shap_summary_created": true,
+  "metrics": [
+    {
+      "model": "XGBoost",
+      "mae_eur": 3391.479,
+      "rmse_eur": 6715.3314,
+      "r2": 0.8743
+    },
+    {
+      "model": "Random Forest",
+      "mae_eur": 3453.1579,
+      "rmse_eur": 6944.3161,
+      "r2": 0.8656
+    },
+    {
+      "model": "Linear Regression",
+      "mae_eur": 4530.5262,
+      "rmse_eur": 8228.4982,
+      "r2": 0.8113
+    },
+    {
+      "model": "Dummy Regressor",
+      "mae_eur": 12060.5155,
+      "rmse_eur": 19362.874,
+      "r2": -0.0448
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "model",
+      "importance": 0.5919
+    },
+    {
+      "feature": "brand",
+      "importance": 0.2198
+    },
+    {
+      "feature": "transmission",
+      "importance": 0.086
+    },
+    {
+      "feature": "horsepower",
+      "importance": 0.0466
+    },
+    {
+      "feature": "fuel_type",
+      "importance": 0.0249
+    }
+  ]
+}

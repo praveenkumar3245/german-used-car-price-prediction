@@ -1,0 +1,27 @@
+[
+  {
+    "finding": "Jaguar leads the descriptive retention index: its median 7–10-year listing price is 86% of its 0–3-year median.",
+    "recommendation": "Use the result to shortlist brands for resale-focused inventory, then validate within comparable model and equipment groups before purchasing.",
+    "caveat": "This index is descriptive and can be affected by each brand's model mix."
+  },
+  {
+    "finding": "Automatic listings show a 92.8% higher median asking price than manual listings.",
+    "recommendation": "Treat transmission as a pricing and merchandising signal; compare predicted premiums within the same model rather than applying a flat markup.",
+    "caveat": "Automatic cars in this sample are newer and more powerful on average."
+  },
+  {
+    "finding": "Diesel's median asking price is +10.6% versus petrol in the cleaned market sample.",
+    "recommendation": "Segment fuel comparisons by age, power and mileage before using them in a buying decision; use the trained model for adjusted estimates.",
+    "caveat": "Fuel-group medians do not isolate a causal fuel premium."
+  },
+  {
+    "finding": "Listings with 125–200k km have a 62.7% lower median asking price than listings below 25k km.",
+    "recommendation": "Surface annual mileage alongside total mileage so unusually intensive use is visible in appraisal and negotiation workflows.",
+    "caveat": "Mileage bands also differ in vehicle age and model composition."
+  },
+  {
+    "finding": "Model is the largest aggregated XGBoost importance group.",
+    "recommendation": "Prioritize accurate capture of this field in listing forms and monitor it for data drift because it has the strongest model influence.",
+    "caveat": "Feature importance measures predictive contribution, not causality."
+  }
+]

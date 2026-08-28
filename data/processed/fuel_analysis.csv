@@ -1,0 +1,11 @@
+fuel_type,listings,median_price_eur,median_age_years,median_horsepower
+Petrol,32475,17990.0,5.0,132.0
+Diesel,20278,19900.0,6.0,160.0
+Hybrid,2898,30240.0,2.0,178.0
+Electric,1385,29911.0,2.0,158.0
+LPG,264,15995.0,4.0,114.0
+CNG,122,13984.0,5.0,109.0
+Diesel Hybrid,118,43740.0,3.0,197.0
+Other,64,25245.0,3.5,135.5
+Hydrogen,17,26840.0,4.0,154.0
+Ethanol,4,4515.0,16.0,158.5
